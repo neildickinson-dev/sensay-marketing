@@ -10,9 +10,9 @@ const CHARITIES = [
     tag: 'AAC',
   },
   {
-    name: 'I CAN',
-    url: 'https://www.ican.org.uk',
-    desc: 'Children\'s communication charity providing support, information and resources for children with speech, language and communication needs (SLCN).',
+    name: 'Speech and Language UK',
+    url: 'https://speechandlanguage.org.uk',
+    desc: 'Children\'s communication charity, formerly I CAN. Support, information and resources for children with speech, language and communication needs (SLCN).',
     tag: 'SLCN',
   },
   {
@@ -52,9 +52,9 @@ const CHARITIES = [
     tag: 'Disability',
   },
   {
-    name: 'Speech and Language UK',
-    url: 'https://speechandlanguage.org.uk',
-    desc: 'Formerly AFASIC. Supports children and young people with speech, language and communication needs, and the families and professionals around them.',
+    name: 'Afasic',
+    url: 'https://afasic.org.uk',
+    desc: 'Parent-led UK charity for children and young people with speech, language and communication needs, with a focus on developmental language disorder. Runs a helpline for families.',
     tag: 'Speech & language',
   },
 ]
